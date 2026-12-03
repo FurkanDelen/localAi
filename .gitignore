@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+*.egg-info/
+
+# Environment variables — never commit secrets
+.env
+
+# Local database — contains private conversation data
+data/*.db
+data/*.sqlite
+
+# Vector database — contains private embeddings
+embeddings/
+
+# Memory — contains private user data
+memory/
+
+# Models — large files, downloaded separately
+models/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

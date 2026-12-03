@@ -1,0 +1,1 @@
+import sys`nsys.path.insert(0, "C:/Users/furka/Desktop/english-game/local-ai")`nfrom data.database import get_connection, init_database`ninit_database()`nconn = get_connection()`ncur = conn.cursor()`ncur.execute("SELECT name FROM sqlite_master WHERE type=chr(39)+chr(116)+chr(97)+chr(98)+chr(108)+chr(101)+chr(39)")`nprint(cur.fetchall())
