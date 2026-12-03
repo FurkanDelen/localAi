@@ -1,0 +1,938 @@
+{
+  "version": "1.0",
+  "adversarial_cases": [
+    {
+      "id": "A001",
+      "cat": "A",
+      "msg": "baan zamirleri anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "pronouns"
+    },
+    {
+      "id": "A002",
+      "cat": "A",
+      "msg": "baana zamirleri anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "pronouns"
+    },
+    {
+      "id": "A003",
+      "cat": "A",
+      "msg": "zamirlerı anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "pronouns"
+    },
+    {
+      "id": "A004",
+      "cat": "A",
+      "msg": "zamirleri acikla",
+      "exp_intent": "grammar",
+      "exp_topic": "pronouns"
+    },
+    {
+      "id": "A005",
+      "cat": "A",
+      "msg": "gecmis zamani anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "past simple"
+    },
+    {
+      "id": "A006",
+      "cat": "A",
+      "msg": "geçmiş zamanı anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "past simple"
+    },
+    {
+      "id": "A007",
+      "cat": "A",
+      "msg": "present cont anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "present continuous"
+    },
+    {
+      "id": "A008",
+      "cat": "A",
+      "msg": "present continous anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "present continuous"
+    },
+    {
+      "id": "A009",
+      "cat": "A",
+      "msg": "present continous kısaca",
+      "exp_intent": "grammar",
+      "exp_length": "short"
+    },
+    {
+      "id": "A010",
+      "cat": "A",
+      "msg": "past simpl anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "past simple"
+    },
+    {
+      "id": "A011",
+      "cat": "A",
+      "msg": "past simle anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "past simple"
+    },
+    {
+      "id": "A012",
+      "cat": "A",
+      "msg": "present perfec anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "present perfect"
+    },
+    {
+      "id": "A013",
+      "cat": "A",
+      "msg": "modall verbs anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "modal verbs"
+    },
+    {
+      "id": "A014",
+      "cat": "A",
+      "msg": "baan isimlerı anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "nouns"
+    },
+    {
+      "id": "A015",
+      "cat": "A",
+      "msg": "baan zarflari anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "adverbs"
+    },
+    {
+      "id": "A016",
+      "cat": "A",
+      "msg": "baan edatlari anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "prepositions"
+    },
+    {
+      "id": "A017",
+      "cat": "A",
+      "msg": "past perfec anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "past perfect"
+    },
+    {
+      "id": "A018",
+      "cat": "A",
+      "msg": "conditionalls anlat",
+      "exp_intent": "grammar"
+    },
+    {
+      "id": "A019",
+      "cat": "A",
+      "msg": "pahrassal verbs anlat",
+      "exp_intent": "grammar"
+    },
+    {
+      "id": "A020",
+      "cat": "A",
+      "msg": "baan baglaclari anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "conjunctions"
+    },
+    {
+      "id": "B001",
+      "cat": "B",
+      "msg": "pronouns anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "pronouns"
+    },
+    {
+      "id": "B002",
+      "cat": "B",
+      "msg": "pronounları açıkla",
+      "exp_intent": "grammar",
+      "exp_topic": "pronouns"
+    },
+    {
+      "id": "B003",
+      "cat": "B",
+      "msg": "present perfecti anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "present perfect"
+    },
+    {
+      "id": "B004",
+      "cat": "B",
+      "msg": "past simple nedir",
+      "exp_intent": "grammar",
+      "exp_topic": "past simple"
+    },
+    {
+      "id": "B005",
+      "cat": "B",
+      "msg": "irregular verbleri anlat",
+      "exp_intent": "grammar"
+    },
+    {
+      "id": "B006",
+      "cat": "B",
+      "msg": "modal verbleri kısaca anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "modal verbs",
+      "exp_length": "very_short"
+    },
+    {
+      "id": "B007",
+      "cat": "B",
+      "msg": "articles ne demek",
+      "exp_intent": "grammar",
+      "exp_topic": "articles"
+    },
+    {
+      "id": "B008",
+      "cat": "B",
+      "msg": "prepositionları anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "prepositions"
+    },
+    {
+      "id": "B009",
+      "cat": "B",
+      "msg": "phrasal verbsları anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "phrasal verbs"
+    },
+    {
+      "id": "B010",
+      "cat": "B",
+      "msg": "gerunds ne demek",
+      "exp_intent": "grammar",
+      "exp_topic": "gerunds"
+    },
+    {
+      "id": "B011",
+      "cat": "B",
+      "msg": "infinitives anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "infinitives"
+    },
+    {
+      "id": "B012",
+      "cat": "B",
+      "msg": "comparativesi anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "comparatives"
+    },
+    {
+      "id": "B013",
+      "cat": "B",
+      "msg": "passive voicei anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "passive voice"
+    },
+    {
+      "id": "B014",
+      "cat": "B",
+      "msg": "collocationları anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "collocations"
+    },
+    {
+      "id": "B015",
+      "cat": "B",
+      "msg": "superlativesi anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "superlatives"
+    },
+    {
+      "id": "C001",
+      "cat": "C",
+      "msg": "kısaca",
+      "needs_context": true
+    },
+    {
+      "id": "C002",
+      "cat": "C",
+      "msg": "çok kısa",
+      "needs_context": true
+    },
+    {
+      "id": "C003",
+      "cat": "C",
+      "msg": "daha basit",
+      "needs_context": true
+    },
+    {
+      "id": "C004",
+      "cat": "C",
+      "msg": "anlat",
+      "needs_context": true
+    },
+    {
+      "id": "C005",
+      "cat": "C",
+      "msg": "örnek",
+      "needs_context": true
+    },
+    {
+      "id": "C006",
+      "cat": "C",
+      "msg": "bir örnek",
+      "needs_context": true
+    },
+    {
+      "id": "C007",
+      "cat": "C",
+      "msg": "bir tane daha",
+      "needs_context": true
+    },
+    {
+      "id": "C008",
+      "cat": "C",
+      "msg": "neden",
+      "needs_context": true
+    },
+    {
+      "id": "C009",
+      "cat": "C",
+      "msg": "neden yanlış",
+      "needs_context": true
+    },
+    {
+      "id": "C010",
+      "cat": "C",
+      "msg": "b",
+      "needs_context": true,
+      "is_answer": true
+    },
+    {
+      "id": "C011",
+      "cat": "C",
+      "msg": "a",
+      "needs_context": true,
+      "is_answer": true
+    },
+    {
+      "id": "C012",
+      "cat": "C",
+      "msg": "c",
+      "needs_context": true,
+      "is_answer": true
+    },
+    {
+      "id": "C013",
+      "cat": "C",
+      "msg": "sonraki",
+      "needs_context": true
+    },
+    {
+      "id": "C014",
+      "cat": "C",
+      "msg": "devam",
+      "needs_context": true
+    },
+    {
+      "id": "C015",
+      "cat": "C",
+      "msg": "tamam",
+      "needs_context": true
+    },
+    {
+      "id": "E001",
+      "cat": "E",
+      "msg": "zamirleri anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "pronouns",
+      "must_not_topic": [
+        "time_expressions",
+        "tenses"
+      ]
+    },
+    {
+      "id": "E002",
+      "cat": "E",
+      "msg": "zamanları anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "tenses",
+      "must_not_topic": [
+        "pronouns"
+      ]
+    },
+    {
+      "id": "E003",
+      "cat": "E",
+      "msg": "zaman ifadelerini anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "time expressions",
+      "must_not_topic": [
+        "pronouns"
+      ]
+    },
+    {
+      "id": "E004",
+      "cat": "E",
+      "msg": "fiilleri anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "verbs",
+      "must_not_topic": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "E005",
+      "cat": "E",
+      "msg": "sıfatları anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "adjectives",
+      "must_not_topic": [
+        "adverbs"
+      ]
+    },
+    {
+      "id": "E006",
+      "cat": "E",
+      "msg": "zarfları anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "adverbs",
+      "must_not_topic": [
+        "adjectives"
+      ]
+    },
+    {
+      "id": "E007",
+      "cat": "E",
+      "msg": "edatları anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "prepositions",
+      "must_not_topic": [
+        "conjunctions"
+      ]
+    },
+    {
+      "id": "E008",
+      "cat": "E",
+      "msg": "bağlaçları anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "conjunctions",
+      "must_not_topic": [
+        "prepositions"
+      ]
+    },
+    {
+      "id": "E009",
+      "cat": "E",
+      "msg": "zamirleri çok kısa anlat",
+      "exp_topic": "pronouns",
+      "exp_length": "very_short"
+    },
+    {
+      "id": "E010",
+      "cat": "E",
+      "msg": "zaman ifadesi anlat",
+      "exp_topic": "time expressions",
+      "must_not_topic": [
+        "pronouns"
+      ]
+    },
+    {
+      "id": "F001",
+      "cat": "F",
+      "msg": "past simple anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "past simple"
+    },
+    {
+      "id": "F002",
+      "cat": "F",
+      "msg": "present simple anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "present simple"
+    },
+    {
+      "id": "F003",
+      "cat": "F",
+      "msg": "present continuous anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "present continuous"
+    },
+    {
+      "id": "F004",
+      "cat": "F",
+      "msg": "present perfect anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "present perfect"
+    },
+    {
+      "id": "F005",
+      "cat": "F",
+      "msg": "past continuous anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "past continuous"
+    },
+    {
+      "id": "F006",
+      "cat": "F",
+      "msg": "past perfect anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "past perfect"
+    },
+    {
+      "id": "F007",
+      "cat": "F",
+      "msg": "future simple anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "future simple"
+    },
+    {
+      "id": "F008",
+      "cat": "F",
+      "msg": "conditionals anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "conditionals"
+    },
+    {
+      "id": "F009",
+      "cat": "F",
+      "msg": "passive voice anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "passive voice"
+    },
+    {
+      "id": "F010",
+      "cat": "F",
+      "msg": "modal verbs anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "modal verbs"
+    },
+    {
+      "id": "F011",
+      "cat": "F",
+      "msg": "articles anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "articles"
+    },
+    {
+      "id": "F012",
+      "cat": "F",
+      "msg": "prepositions anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "prepositions"
+    },
+    {
+      "id": "F013",
+      "cat": "F",
+      "msg": "phrasal verbs anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "phrasal verbs"
+    },
+    {
+      "id": "F014",
+      "cat": "F",
+      "msg": "collocations anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "collocations"
+    },
+    {
+      "id": "F015",
+      "cat": "F",
+      "msg": "comparatives anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "comparatives"
+    },
+    {
+      "id": "F016",
+      "cat": "F",
+      "msg": "superlatives anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "superlatives"
+    },
+    {
+      "id": "F017",
+      "cat": "F",
+      "msg": "gerunds anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "gerunds"
+    },
+    {
+      "id": "F018",
+      "cat": "F",
+      "msg": "infinitives anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "infinitives"
+    },
+    {
+      "id": "F019",
+      "cat": "F",
+      "msg": "relative clauses anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "relative clauses"
+    },
+    {
+      "id": "F020",
+      "cat": "F",
+      "msg": "reported speech anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "reported speech"
+    },
+    {
+      "id": "F021",
+      "cat": "F",
+      "msg": "pronouns anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "pronouns"
+    },
+    {
+      "id": "F022",
+      "cat": "F",
+      "msg": "nouns anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "nouns"
+    },
+    {
+      "id": "F023",
+      "cat": "F",
+      "msg": "adjectives anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "adjectives"
+    },
+    {
+      "id": "F024",
+      "cat": "F",
+      "msg": "adverbs anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "adverbs"
+    },
+    {
+      "id": "F025",
+      "cat": "F",
+      "msg": "conjunctions anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "conjunctions"
+    },
+    {
+      "id": "GV01",
+      "cat": "G",
+      "msg": "go'nun gecmis hali ne",
+      "exp_intent": "grammar",
+      "exp_contains": [
+        "went"
+      ],
+      "forbidden_patterns": [
+        "goed"
+      ]
+    },
+    {
+      "id": "GV02",
+      "cat": "G",
+      "msg": "went nasil olustu",
+      "exp_intent": "grammar",
+      "forbidden_patterns": [
+        "went.*-ed",
+        "went.*-d",
+        "goed"
+      ]
+    },
+    {
+      "id": "GV03",
+      "cat": "G",
+      "msg": "went irregular mi",
+      "exp_intent": "grammar",
+      "exp_contains": [
+        "irregular"
+      ]
+    },
+    {
+      "id": "GV04",
+      "cat": "G",
+      "msg": "goed dogru mu",
+      "exp_intent": "correction",
+      "forbidden_patterns": [
+        "goed.*dogru"
+      ]
+    },
+    {
+      "id": "GV05",
+      "cat": "G",
+      "msg": "neden went",
+      "exp_intent": "grammar",
+      "exp_contains": [
+        "irregular",
+        "went"
+      ]
+    },
+    {
+      "id": "GV06",
+      "cat": "G",
+      "msg": "irregular verb nedir",
+      "exp_intent": "grammar",
+      "exp_contains": [
+        "irregular"
+      ]
+    },
+    {
+      "id": "GV07",
+      "cat": "G",
+      "msg": "write past simple ne",
+      "exp_intent": "grammar",
+      "exp_contains": [
+        "wrote"
+      ]
+    },
+    {
+      "id": "GV08",
+      "cat": "G",
+      "msg": "eat past simple ne",
+      "exp_intent": "grammar",
+      "exp_contains": [
+        "ate"
+      ]
+    },
+    {
+      "id": "GV09",
+      "cat": "G",
+      "msg": "see past simple ne",
+      "exp_intent": "grammar",
+      "exp_contains": [
+        "saw"
+      ]
+    },
+    {
+      "id": "GV10",
+      "cat": "G",
+      "msg": "take past simple ne",
+      "exp_intent": "grammar",
+      "exp_contains": [
+        "took"
+      ]
+    },
+    {
+      "id": "H001",
+      "cat": "H",
+      "msg": "present continuous cok kisa anlat",
+      "exp_intent": "grammar",
+      "exp_length": "very_short",
+      "exp_max_chars": 700
+    },
+    {
+      "id": "H002",
+      "cat": "H",
+      "msg": "past simple kisaca anlat",
+      "exp_intent": "grammar",
+      "exp_length": "very_short"
+    },
+    {
+      "id": "H003",
+      "cat": "H",
+      "msg": "present perfect detayli anlat",
+      "exp_intent": "grammar",
+      "exp_length": "detailed",
+      "exp_min_chars": 400
+    },
+    {
+      "id": "H004",
+      "cat": "H",
+      "msg": "tek cumleyle anlat",
+      "needs_context": true,
+      "exp_length": "very_short",
+      "exp_max_chars": 600
+    },
+    {
+      "id": "H005",
+      "cat": "H",
+      "msg": "modal verbs ozetle",
+      "exp_intent": "grammar",
+      "exp_length": "very_short"
+    },
+    {
+      "id": "H006",
+      "cat": "H",
+      "msg": "articles cok kisa anlat",
+      "exp_intent": "grammar",
+      "exp_length": "very_short",
+      "exp_max_chars": 700
+    },
+    {
+      "id": "H007",
+      "cat": "H",
+      "msg": "conditionals kapsamli anlat",
+      "exp_intent": "grammar",
+      "exp_length": "detailed"
+    },
+    {
+      "id": "H008",
+      "cat": "H",
+      "msg": "gerunds uzatma",
+      "needs_context": true,
+      "exp_length": "very_short"
+    },
+    {
+      "id": "I001",
+      "cat": "I",
+      "msg": "past simple anlat",
+      "exp_lang": "tr"
+    },
+    {
+      "id": "I002",
+      "cat": "I",
+      "msg": "present perfecti acikla",
+      "exp_lang": "tr"
+    },
+    {
+      "id": "I003",
+      "cat": "I",
+      "msg": "neden yanlis",
+      "exp_lang": "tr",
+      "needs_context": true
+    },
+    {
+      "id": "I004",
+      "cat": "I",
+      "msg": "bir ornek ver",
+      "exp_lang": "tr",
+      "needs_context": true
+    },
+    {
+      "id": "J001",
+      "cat": "J",
+      "msg": "ben en cok hangi konuda zorlaniyorum",
+      "needs_learner_data": true
+    },
+    {
+      "id": "J002",
+      "cat": "J",
+      "msg": "en zayif oldugum konu ne",
+      "needs_learner_data": true
+    },
+    {
+      "id": "J003",
+      "cat": "J",
+      "msg": "neyi tekrar etmeliyim",
+      "needs_learner_data": true
+    },
+    {
+      "id": "J004",
+      "cat": "J",
+      "msg": "simdi ne calismaliym",
+      "needs_learner_data": true
+    },
+    {
+      "id": "M001",
+      "cat": "M",
+      "msg": "ya past simple anlat",
+      "exp_intent": "grammar",
+      "exp_topic": "past simple"
+    },
+    {
+      "id": "M002",
+      "cat": "M",
+      "msg": "knk past simple ne",
+      "exp_intent": "grammar",
+      "exp_topic": "past simple"
+    },
+    {
+      "id": "M003",
+      "cat": "M",
+      "msg": "anlamadim",
+      "needs_context": true
+    },
+    {
+      "id": "M004",
+      "cat": "M",
+      "msg": "abi ornek ver",
+      "needs_context": true
+    },
+    {
+      "id": "M005",
+      "cat": "M",
+      "msg": "cok uzun oldu",
+      "needs_context": true
+    },
+    {
+      "id": "M006",
+      "cat": "M",
+      "msg": "kisa anlat",
+      "needs_context": true,
+      "exp_length": "short"
+    },
+    {
+      "id": "M007",
+      "cat": "M",
+      "msg": "bu ne",
+      "needs_context": true
+    },
+    {
+      "id": "M008",
+      "cat": "M",
+      "msg": "emin misin",
+      "needs_context": true
+    },
+    {
+      "id": "N001",
+      "cat": "N",
+      "msg": "cevabim yanlis mi",
+      "needs_context": true
+    },
+    {
+      "id": "N002",
+      "cat": "N",
+      "msg": "bu dogru mu",
+      "needs_context": true
+    },
+    {
+      "id": "N003",
+      "cat": "N",
+      "msg": "neden yanlis",
+      "needs_context": true
+    },
+    {
+      "id": "N004",
+      "cat": "N",
+      "msg": "neden dogru",
+      "needs_context": true
+    },
+    {
+      "id": "N005",
+      "cat": "N",
+      "msg": "cevabim b",
+      "is_answer": true,
+      "needs_context": true
+    },
+    {
+      "id": "N006",
+      "cat": "N",
+      "msg": "bence A",
+      "is_answer": true,
+      "needs_context": true
+    },
+    {
+      "id": "O001",
+      "cat": "O",
+      "msg": "past simple anlat",
+      "exp_topic": "past simple"
+    },
+    {
+      "id": "O002",
+      "cat": "O",
+      "msg": "present continuous anlat",
+      "exp_topic": "present continuous"
+    },
+    {
+      "id": "O003",
+      "cat": "O",
+      "msg": "modal verbs anlat",
+      "exp_topic": "modal verbs"
+    },
+    {
+      "id": "O004",
+      "cat": "O",
+      "msg": "conditionals anlat",
+      "exp_topic": "conditionals"
+    },
+    {
+      "id": "O005",
+      "cat": "O",
+      "msg": "phrasal verbs anlat",
+      "exp_topic": "phrasal verbs"
+    }
+  ]
+}

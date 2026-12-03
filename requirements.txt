@@ -1,0 +1,16 @@
+# Local AI Server — Python dependencies
+# Install with: pip install -r requirements.txt
+# All packages run locally. None of these send your data to external AI services.
+
+# Web framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# HTTP client for talking to local Ollama
+httpx==0.27.2
+
+# Data validation
+pydantic==2.9.2
+
+# Environment variable management
+python-dotenv==1.0.1
