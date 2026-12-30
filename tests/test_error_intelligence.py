@@ -1,6 +1,6 @@
 # tests/test_error_intelligence.py
 import sys, os
-os.chdir(r'C:\Users\furka\Desktop\english-game\local-ai')
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, '.')
 from data.database import init_database
 init_database()

@@ -1,7 +1,7 @@
 # tests/regression/test_rag_grounding.py
 # FAST — no LLM calls. Tests RAG index and retrieval quality.
 import sys
-sys.path.insert(0, 'C:/Users/furka/Desktop/english-game/local-ai')
+sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[2]))
 if hasattr(sys.stdout, 'reconfigure'):
     try: sys.stdout.reconfigure(encoding='utf-8')
     except Exception: pass

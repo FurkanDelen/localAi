@@ -1,8 +1,8 @@
-import json,sys,re,urllib.request
+import json,os,sys,re,urllib.request
 sys.stdout.reconfigure(encoding='utf-8',errors='replace') if hasattr(sys.stdout,'reconfigure') else None
-sys.path.insert(0,'C:/Users/furka/Desktop/english-game/local-ai')
+sys.path.insert(0,os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 BASE="http://localhost:8000"
-API_KEY="261cc3e770538ad153c7a937daf8ec5c43cbf8ec03ce0afbf3640bca8e272d4f"
+API_KEY=os.environ.get("AI_API_KEY","")
 _HDR={"Content-Type":"application/json","X-API-Key":API_KEY}
 passed=0;failed=0;bugs=[]
 def ok(n):global passed;passed+=1;print(f"  PASS  {n}")

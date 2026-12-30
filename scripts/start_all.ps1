@@ -16,13 +16,14 @@ Start-Process -FilePath $ollamaPath -ArgumentList "serve" -WindowStyle Normal
 Start-Sleep -Seconds 4
 
 Write-Host "[3/4] Starting FastAPI server..." -ForegroundColor Yellow
-$python = "C:\Users\furka\Desktop\english-game\local-ai\venv\Scripts\python.exe"
-$serverDir = "C:\Users\furka\Desktop\english-game\local-ai"
+$serverDir = Split-Path -Parent $PSScriptRoot
+$python = Join-Path $serverDir "venv\Scripts\python.exe"
 Start-Process -FilePath "powershell.exe" -ArgumentList "-NoExit", "-Command", "Set-Location '$serverDir'; & '$python' -m uvicorn server.main:app --host 0.0.0.0 --port 8000" -WindowStyle Normal
 Start-Sleep -Seconds 3
 
 Write-Host "[4/4] Starting chatbot UI server..." -ForegroundColor Yellow
-$uiDir = "C:\Users\furka\Desktop\english-game\english-game"
+# The chatbot UI lives in a separate "english-game" folder next to this project
+$uiDir = Join-Path (Split-Path -Parent $serverDir) "english-game"
 Start-Process -FilePath "powershell.exe" -ArgumentList "-NoExit", "-Command", "Set-Location '$uiDir'; & '$python' -m http.server 3000" -WindowStyle Normal
 Start-Sleep -Seconds 2
 
@@ -31,7 +32,7 @@ Write-Host "All services started!" -ForegroundColor Green
 Write-Host ""
 Write-Host "Chatbot:  http://localhost:3000/linguaforge-chat.html" -ForegroundColor Cyan
 Write-Host "API:      http://127.0.0.1:8000" -ForegroundColor Cyan
-Write-Host "API Key:  261cc3e770538ad153c7a937daf8ec5c43cbf8ec03ce0afbf3640bca8e272d4f" -ForegroundColor Yellow
+Write-Host "API Key:  see AI_API_KEY in .env" -ForegroundColor Yellow
 Write-Host ""
 
 Start-Sleep -Seconds 3

@@ -19,7 +19,8 @@ data/*.sqlite
 embeddings/
 
 # Memory — contains private user data
-memory/
+memory/*
+!memory/*.py
 
 # Models — large files, downloaded separately
 models/

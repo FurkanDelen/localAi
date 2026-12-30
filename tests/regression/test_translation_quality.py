@@ -2,7 +2,7 @@
 # FAST — no LLM calls. Tests knowledge base translation accuracy.
 import sys, re
 from pathlib import Path
-sys.path.insert(0, 'C:/Users/furka/Desktop/english-game/local-ai')
+sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[2]))
 if hasattr(sys.stdout, 'reconfigure'):
     try: sys.stdout.reconfigure(encoding='utf-8')
     except Exception: pass
@@ -13,7 +13,7 @@ def ok(name):
 def fail(name, detail=""):
     global F; F+=1; print(f"  FAIL  {name}  {detail}")
 
-KNOW = Path('C:/Users/furka/Desktop/english-game/local-ai/knowledge')
+KNOW = Path(__file__).resolve().parents[2] / 'knowledge'
 te_md = (KNOW/'grammar'/'time_expressions.md').read_text(encoding='utf-8').lower()
 
 print("\n=== TRANSLATION: Time Expressions (knowledge base) ===")

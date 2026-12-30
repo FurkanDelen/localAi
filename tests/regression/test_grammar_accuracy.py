@@ -2,7 +2,7 @@
 # FAST — no LLM calls
 import sys, re
 from pathlib import Path
-sys.path.insert(0, 'C:/Users/furka/Desktop/english-game/local-ai')
+sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parents[2]))
 if hasattr(sys.stdout, 'reconfigure'):
     try: sys.stdout.reconfigure(encoding='utf-8')
     except Exception: pass
@@ -52,7 +52,7 @@ for base,(ps,pp) in [("go",("went","gone")),("see",("saw","seen")),
                      ("take",("took","taken")),("come",("came","come"))]:
     ok(f"{base}->{ps}->{pp}") if IRREGULAR.get(base)==(ps,pp) else fail(base,IRREGULAR.get(base))
 
-KNOW = Path('C:/Users/furka/Desktop/english-game/local-ai/knowledge')
+KNOW = Path(__file__).resolve().parents[2] / 'knowledge'
 
 print("\n=== GRAMMAR: Knowledge Base Files ===")
 irreg_md = (KNOW/'grammar'/'irregular_verbs.md').read_text(encoding='utf-8')

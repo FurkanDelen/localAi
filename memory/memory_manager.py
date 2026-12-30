@@ -1,7 +1,3 @@
-"""Writes memory/memory_manager.py. Run: python scripts/write_memory.py"""
-import pathlib
-
-part1 = '''\
 # memory/memory_manager.py
 # Local memory system. All storage is local SQLite. Nothing sent externally.
 #
@@ -82,11 +78,9 @@ class LongTermMemory:
             return ""
         lines = ["Relevant information from memory:"]
         for item in items:
-            lines.append(f"- [{item[\"memory_type\"]}] {item[\"content\"]}")
+            lines.append("- [" + item["memory_type"] + "] " + item["content"])
         return "\n".join(lines)
 
-'''
-part2 = '''\
 
 class MemoryEvaluator:
     """Rule-based evaluator for memory candidates."""
@@ -149,10 +143,3 @@ class MemoryManager:
 
     def clear_conversation(self):
         self.short_term.clear()
-'''
-
-import pathlib
-out = pathlib.Path("C:/Users/furka/Desktop/english-game/local-ai/memory/memory_manager.py")
-out.parent.mkdir(parents=True, exist_ok=True)
-out.write_text(part1 + part2, encoding="utf-8")
-print(f"Written {out} ({len(part1+part2)} bytes)")

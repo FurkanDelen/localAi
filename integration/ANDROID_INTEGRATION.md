@@ -43,7 +43,7 @@ Note the android_base_url value - example: http://192.168.1.12:8000
 ### 2 - Start in LAN mode
 
 ```powershell
-cd C:\Users\furka\Desktop\english-game\local-ai
+cd path\to\localAi
 .\scripts\start_lan.ps1
 ```
 
@@ -100,7 +100,7 @@ val okHttpClient = OkHttpClient.Builder()
 
 Store the API key in local.properties (never in source control):
 ```
-LOCAL_AI_API_KEY=261cc3e770538ad153c7a937daf8ec5c43cbf8ec03ce0afbf3640bca8e272d4f
+LOCAL_AI_API_KEY=<your AI_API_KEY from .env>
 LOCAL_AI_BASE_URL=http://192.168.1.12:8000
 ```
 

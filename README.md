@@ -1,140 +1,94 @@
-# 🤖 Local AI Server
+# Local AI
 
-Tamamen **yerel** çalışan, gizliliğe önem veren bir yapay zeka sunucusu.  
-Verileriniz hiçbir zaman dışarıya çıkmaz — her şey kendi bilgisayarınızda kalır.
+A self-hosted AI server for learning English. It runs a language model on your own computer through
+[Ollama](https://ollama.com) and exposes it as a REST API, so conversations and learning history stay on your machine.
 
----
+## Features
 
-## 🚀 Özellikler
+- **Chat and teacher mode** - conversations with session memory, plus a tutor that explains grammar and evaluates answers, with streaming responses
+- **Learning engine** - tracks mistakes and mastery per topic, plans what to study next, schedules vocabulary reviews
+- **Content generation** - reading passages by CEFR level, vocabulary extraction, quizzes
+- **RAG** - answers grounded in the Markdown files in `knowledge/` or in your own documents (optional)
+- **LAN access** - use it from a phone on the same Wi-Fi, protected by an API key
 
-- 🔒 **%100 Yerel** — Hiçbir veri dış sunuculara gönderilmez
-- 🧠 **Ollama Entegrasyonu** — `qwen2.5`, `llama3`, `mistral` gibi modelleri destekler
-- 💬 **Çok Turlu Konuşma** — Oturum bazlı konuşma hafızası
-- 📚 **RAG Desteği** — Kendi bilgi tabanınızı ekleyip sorgulayabilirsiniz
-- 🎓 **Öğretmen Modu** — Dil öğrenimi için özel öğretici AI modu
-- 📊 **Profil Adaptasyonu** — Kullanıcı profiline göre yanıt uyarlaması
-- 🔌 **REST API** — FastAPI tabanlı, hızlı ve modern API
-- 📱 **Android / LAN Erişimi** — Aynı ağdaki cihazlardan erişim desteği
+## Tech stack
 
----
+Python, FastAPI, Ollama (`qwen2.5:7b-instruct` by default), SQLite, ChromaDB and sentence-transformers for RAG.
 
-## 🛠️ Kurulum
+## Getting started
 
-### Gereksinimler
-
-- Python 3.10+
-- [Ollama](https://ollama.com) kurulu ve çalışıyor olmalı
-
-### 1. Modeli İndir
+Requirements: Python 3.10+ and a running Ollama installation.
 
 ```bash
+git clone https://github.com/FurkanDelen/localAi.git
+cd localAi
 ollama pull qwen2.5:7b-instruct-q4_K_M
-```
 
-### 2. Bağımlılıkları Kur
+pip install -r requirements.txt          # core server
+pip install -r config/requirements.txt   # optional: adds the RAG dependencies
 
-```bash
-pip install -r requirements.txt
-```
-
-### 3. Ortam Değişkenlerini Ayarla
-
-```bash
 cp .env.example .env
-# .env dosyasını düzenle
-```
-
-### 4. Sunucuyu Başlat
-
-```bash
-# Windows
-./scripts/start.ps1
-
-# veya direkt Python ile
 uvicorn server.main:app --host 127.0.0.1 --port 8000
 ```
 
----
+On Windows, `scripts/start.ps1` starts Ollama and the server together.
 
-## ⚙️ Yapılandırma (`.env`)
-
-| Değişken | Açıklama | Varsayılan |
-|---|---|---|
-| `AI_SERVER_HOST` | Sunucu adresi | `127.0.0.1` |
-| `AI_SERVER_PORT` | Port | `8000` |
-| `OLLAMA_BASE_URL` | Ollama adresi | `http://127.0.0.1:11434` |
-| `OLLAMA_MODEL` | Kullanılacak model | `qwen2.5:7b-instruct-q4_K_M` |
-| `INTEGRATION_MODE` | `local` veya `lan` | `local` |
-| `AI_API_KEY` | LAN modu için API key | — |
-
----
-
-## 📁 Proje Yapısı
-
-```
-local-ai/
-├── server/          # FastAPI uygulama çekirdeği
-│   ├── main.py          # Uygulama giriş noktası
-│   ├── orchestrator.py  # İstek yönlendirme
-│   ├── teacher.py       # Öğretmen modu
-│   ├── chatbot.py       # Sohbet mantığı
-│   ├── rag/             # Retrieval-Augmented Generation
-│   └── ...
-├── config/          # Yapılandırma dosyaları
-├── data/            # Yerel veritabanı (git'e eklenmez)
-├── knowledge/       # Bilgi tabanı dosyaları
-├── memory/          # Konuşma hafızası (git'e eklenmez)
-├── models/          # Model dosyaları (git'e eklenmez)
-├── scripts/         # Başlatma ve yardımcı scriptler
-├── tests/           # Test dosyaları
-├── training/        # Model fine-tuning verileri
-├── .env.example     # Örnek yapılandırma
-└── requirements.txt # Python bağımlılıkları
-```
-
----
-
-## 🔌 API Kullanımı
-
-Sunucu başladıktan sonra `http://localhost:8000/docs` adresinden Swagger UI'ya erişebilirsiniz.
+Interactive API documentation is at <http://127.0.0.1:8000/docs>.
 
 ```bash
-# Örnek sohbet isteği
-curl -X POST http://localhost:8000/chat \
+curl -X POST http://127.0.0.1:8000/chat \
   -H "Content-Type: application/json" \
-  -d '{"message": "Merhaba!", "session_id": "test"}'
+  -d '{"messages": [{"role": "user", "content": "Explain the past simple tense."}]}'
 ```
 
----
+## Configuration
 
-## 🌐 LAN / Android Erişimi
+Settings are read from `.env`:
 
-Aynı Wi-Fi ağındaki telefonunuzdan erişmek için:
+| Variable | Default | Description |
+|---|---|---|
+| `AI_SERVER_HOST` | `127.0.0.1` | Address the server listens on |
+| `AI_SERVER_PORT` | `8000` | Port |
+| `OLLAMA_BASE_URL` | `http://127.0.0.1:11434` | Ollama address |
+| `OLLAMA_MODEL` | `qwen2.5:7b-instruct-q4_K_M` | Model to use |
+| `INTEGRATION_MODE` | `local` | `local` for this computer only, `lan` for the local network |
+| `AI_API_KEY` | empty | Required in `lan` mode, sent as the `X-API-Key` header |
 
-1. `.env` dosyasında `INTEGRATION_MODE=lan` yap
-2. `AI_API_KEY` için güçlü bir key oluştur:
-   ```bash
-   python -c "import secrets; print(secrets.token_hex(32))"
-   ```
-3. `scripts/start_lan.ps1` ile başlat
-
----
-
-## 🧪 Testler
+For LAN access, set `INTEGRATION_MODE=lan`, generate a key and run `scripts/start_lan.ps1`:
 
 ```bash
-# Tüm testleri çalıştır
-python -m pytest tests/
-
-# API testleri
-./tests/test_api.ps1
-
-# Benchmark
-python scripts/benchmark.py
+python -c "import secrets; print(secrets.token_hex(32))"
 ```
 
----
+See [integration/ANDROID_INTEGRATION.md](integration/ANDROID_INTEGRATION.md) for the phone setup.
 
-## 📄 Lisans
+## Project structure
 
-MIT License — kişisel ve ticari kullanıma açık.
+| Path | Contents |
+|---|---|
+| `server/` | FastAPI app, request routing, teacher and chatbot logic, prompts |
+| `learning/` | Error tracking, mastery, study planning |
+| `rag/` | Document loading, chunking, vector store, retrieval |
+| `memory/` | Short-term and long-term memory |
+| `data/` | SQLite access layer (the database itself is not committed) |
+| `knowledge/` | Grammar, vocabulary and exam notes used by RAG |
+| `integration/` | API key check and LAN information |
+| `config/` | Settings |
+| `scripts/` | Start scripts and benchmarks |
+| `tests/` | Offline regression suite and live API tests |
+
+## Tests
+
+The regression suite needs neither Ollama nor a running server. Its RAG checks need the optional
+dependencies and an indexed knowledge base:
+
+```bash
+python scripts/index_knowledge_base.py
+python tests/regression/run_regression.py
+```
+
+The other files in `tests/` are scripts, and several of them need the server to be running.
+
+## License
+
+[MIT](LICENSE)

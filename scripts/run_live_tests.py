@@ -1,7 +1,8 @@
 # scripts/run_live_tests.py
 import sys, os
-sys.path.insert(0, r'C:\Users\furka\Desktop\english-game\local-ai')
-os.chdir(r'C:\Users\furka\Desktop\english-game\local-ai')
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+os.chdir(ROOT)
 from data.database import init_database
 init_database()
 from server.session_state import is_follow_up, extract_topic_from_message, ConversationState
